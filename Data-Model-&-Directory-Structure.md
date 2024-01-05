@@ -1,6 +1,6 @@
 ## Data Model
 
-![Data Model](https://github.com/akamlakar/dbt_core_transform/blob/main//er-diagram.png)
+![Data Model](https://github.com/akamlakar/dbt-core-transform/blob/main/er-diagram.png)
 
 ## Directory Structure:
 
