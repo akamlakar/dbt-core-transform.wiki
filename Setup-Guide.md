@@ -32,7 +32,7 @@ Before you proceed, set up a Python virtual environment:
     - After generating, run `dbt docs serve` to start a local server.
     - Open a web browser and navigate to the URL provided (usually `http://localhost:8080`) to view the dbt documentation, including model lineage (as below), column descriptions, and more.
 
-    ![lineage](./lineage.png)
+    ![lineage](https://github.com/akamlakar/dbt-core-transform/blob/main/lineage.png)
 
 6. **Exploration**:
     - Use pgAdmin or any SQL client to query and explore the transformed data in Postgres.
